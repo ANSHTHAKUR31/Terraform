@@ -1,0 +1,23 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.backup
+
+# Keys
+*.pem
+*.key
+terra-key
+terra-key.pub
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# mac
+.DS_Store
+
+# tfvars
+*.tfvars
+terraform.tfvars
