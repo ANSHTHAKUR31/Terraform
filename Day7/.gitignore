@@ -1,5 +1,5 @@
 .terraform/
 *.tfstate
 .terraform.lock.hcl
-.terra-key
-.terra-key.pub
+.terra-key-ec2
+.terra-key-ec2.pub
