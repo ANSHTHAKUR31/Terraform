@@ -11,6 +11,6 @@ variable "ec2_ami" {
   type = string
 }
 variable "env"{
-  default = "production"
+  default = "dev"
   type = string
 }
